@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gil Marketing — 60-Second Audit &amp; Proposal Studio</title>
+  <meta name="description" content="Bespoke 90-Day Growth Audit, Paid Acquisition &amp; Post-Click Email/SMS Compounding Proposal by Gil Marketing." />
+  <meta property="og:title" content="Gil Marketing — 90-Day Growth Audit &amp; Compounding Proposal" />
+  <meta property="og:description" content="Tailored paid acquisition, post-click lifecycle compounding, and interactive 3D brand world roadmap prepared by Gil Marketing." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0d'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23c6a972' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' fill='%23c6a972' font-family='Georgia,serif' font-size='30'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mobile Builder Toggle Bar (Hidden in Client View & Print) -->
+  <div class="mobile-builder-bar" id="mobileBuilderBar">
+    <div class="mobile-bar-brand">
+      <span class="wordmark-main">GIL MARKETING</span>
+      <span class="wordmark-sep" aria-hidden="true">/</span>
+      <span class="wordmark-sub">PROPOSAL STUDIO</span>
+    </div>
+    <div class="mobile-bar-actions">
+      <button type="button" class="btn-ghost-sm" id="mobileToggleDrawer" aria-expanded="false" aria-controls="studioSidebar">
+        Edit Brief
+      </button>
+      <button type="button" class="btn-champagne-sm" id="mobileExportPdf">PDF</button>
+    </div>
+  </div>
+
+  <div class="builder-backdrop" id="builderBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell" id="appShell">
+    <!-- LEFT STUDIO BUILDER SIDEBAR (Hidden in ?view=client and @media print) -->
+    <aside class="studio-sidebar" id="studioSidebar" aria-label="Proposal Studio Builder">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">
+          <span class="wordmark-main">GIL MARKETING</span>
+          <span class="wordmark-sub">60-SECOND AUDIT &amp; PROPOSAL STUDIO</span>
+        </div>
+        <button type="button" class="sidebar-close" id="closeSidebarBtn" aria-label="Close Studio Builder">&times;</button>
+      </div>
+
+      <div class="sidebar-scroll">
+        <!-- Quick-Load Presets -->
+        <div class="control-block">
+          <div class="control-kicker">QUICK-LOAD PRESETS</div>
+          <div class="preset-grid" role="group" aria-label="Quick-Load Industry Presets">
+            <button type="button" class="preset-btn" data-preset="multifamily">Multifamily Lease-Up</button>
+            <button type="button" class="preset-btn" data-preset="cigar">Heritage Cigar House</button>
+            <button type="button" class="preset-btn" data-preset="yacht">Luxury Yacht Management</button>
+            <button type="button" class="preset-btn" data-preset="dtc">DTC Brand</button>
+          </div>
+        </div>
+
+        <!-- Prospect Details -->
+        <div class="control-block">
+          <div class="control-kicker">PROSPECT DOSSIER</div>
+          <div class="field-group">
+            <label for="inputCompany">Prospect Company Name</label>
+            <input type="text" id="inputCompany" autocomplete="off" placeholder="e.g. The Meridian Residences" />
+          </div>
+          <div class="field-row-2">
+            <div class="field-group">
+              <label for="inputContact">Contact Name</label>
+              <input type="text" id="inputContact" autocomplete="off" placeholder="e.g. Cameron Paktinat" />
+            </div>
+            <div class="field-group">
+              <label for="inputCity">City / Market</label>
+              <input type="text" id="inputCity" autocomplete="off" placeholder="e.g. Fort Lauderdale, FL" />
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="inputVertical">Vertical</label>
+            <select id="inputVertical">
+              <option value="dtc">DTC E-Commerce</option>
+              <option value="multifamily">Multifamily Lease-Up</option>
+              <option value="luxury">Luxury Services</option>
+              <option value="restricted">Restricted Categories</option>
+              <option value="music">Music / Artist World</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Economic Inputs -->
+        <div class="control-block">
+          <div class="control-kicker">CURRENT ECONOMICS</div>
+          <div class="field-group">
+            <div class="label-row">
+              <label for="inputSpend">Monthly Ad Spend</label>
+              <span class="field-readout" id="readoutSpend">$18,000</span>
+            </div>
+            <input type="number" id="inputSpend" min="1500" max="500000" step="500" />
+          </div>
+          <div class="field-group">
+            <div class="label-row">
+              <label for="inputList">Current Email / SMS List Size</label>
+              <span class="field-readout" id="readoutList">4,200</span>
+            </div>
+            <input type="number" id="inputList" min="0" max="2000000" step="100" />
+          </div>
+          <div class="field-group">
+            <div class="label-row">
+              <label for="inputValue" id="labelValue">Average Order / Contract / Lease Value</label>
+              <span class="field-readout" id="readoutValue">$34,800</span>
+            </div>
+            <input type="number" id="inputValue" min="20" max="500000" step="10" />
+          </div>
+        </div>
+
+        <!-- Recommended Tier -->
+        <div class="control-block">
+          <div class="control-kicker">RECOMMENDED ENGAGEMENT TIER</div>
+          <div class="field-group">
+            <label for="inputTier" class="sr-only">Recommended Tier</label>
+            <select id="inputTier">
+              <option value="core">Core Paid + Email Retainer — $3,500/mo</option>
+              <option value="growth">Growth + Creative Engine — $5,500/mo</option>
+              <option value="flagship">Flagship 3D Interactive World + Retainer — $10,000 setup + $4,500/mo</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Footer Actions -->
+      <div class="sidebar-footer">
+        <button type="button" class="btn-primary-full" id="btnCopyShare">
+          <span id="copyShareLabel">Copy Client Share Link</span>
+        </button>
+        <div class="sidebar-footer-row">
+          <button type="button" class="btn-outline-half" id="btnExportPdf">Export Luxury PDF</button>
+          <a href="?view=client" target="_blank" rel="noopener noreferrer" class="btn-outline-half" id="btnPreviewClient">Preview Client View &rarr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT LIVE BESPOKE PROPOSAL CANVAS -->
+    <main class="proposal-stage" id="proposalStage">
+      <!-- Quiet Client-View Top Bar (Visible ONLY in ?view=client, hidden in @media print) -->
+      <header class="client-topbar" id="clientTopbar" aria-label="Proposal Actions">
+        <div class="client-topbar-inner">
+          <div class="client-topbar-brand">
+            <span class="wordmark-main">GIL MARKETING</span>
+            <span class="wordmark-sep" aria-hidden="true">/</span>
+            <span class="wordmark-sub">CONFIDENTIAL GROWTH PROPOSAL</span>
+          </div>
+          <button type="button" class="btn-client-print" id="btnClientPrint">Save / Print PDF</button>
+        </div>
+      </header>
+
+      <article class="proposal-document" id="proposalDocument">
+        <!-- 01 / EXECUTIVE COVER & THESIS -->
+        <section class="doc-section doc-cover">
+          <div class="cover-masthead">
+            <div class="masthead-left">
+              <span class="masthead-brand">GIL MARKETING</span>
+              <span class="masthead-domain">GIL.MARKETING</span>
+            </div>
+            <div class="masthead-right">
+              <span class="masthead-doc-id" id="docRef">PROPOSAL REF · GM-2026</span>
+              <span class="masthead-date" id="docDate">DECEMBER 2026</span>
+            </div>
+          </div>
+
+          <div class="kicker-row">
+            <span class="index-mark">01</span>
+            <span class="hairline-short" aria-hidden="true"></span>
+            <span class="kicker-text" id="coverKicker">90-DAY GROWTH AUDIT &amp; COMPOUNDING PROPOSAL</span>
+          </div>
+
+          <p class="prepared-for">
+            Prepared exclusively for <strong id="outCompanyHeader">The Meridian Residences</strong>
+            <span class="sep-dot" aria-hidden="true">&middot;</span>
+            Attn: <span id="outContactHeader">Cameron Paktinat</span>
+            <span class="sep-dot" aria-hidden="true">&middot;</span>
+            <span id="outCityHeader">Fort Lauderdale, FL</span>
+          </p>
+
+          <h1 class="cover-title" id="outCoverHeadline">
+            Compounding lease-up velocity through disciplined paid acquisition &amp; post-click lifecycle architecture.
+          </h1>
+
+          <p class="cover-thesis" id="outCoverThesis"></p>
+
+          <div class="dossier-strip" aria-label="Prospect Baseline Parameters">
+            <div class="dossier-cell">
+              <span class="dossier-label">SECTOR</span>
+              <span class="dossier-value" id="outVerticalLabel">Multifamily Lease-Up</span>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label">MONTHLY MEDIA SPEND</span>
+              <span class="dossier-value tabular" id="outSpendLabel">$18,000 / mo</span>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label">OWNED EMAIL / SMS BASE</span>
+              <span class="dossier-value tabular" id="outListLabel">4,200 contacts</span>
+            </div>
+            <div class="dossier-cell">
+              <span class="dossier-label" id="outValueTitle">AVG. ANNUAL LEASE VALUE</span>
+              <span class="dossier-value tabular" id="outValueLabel">$34,800</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 / 90-DAY & 12-MONTH COMPOUNDING PROJECTION -->
+        <section class="doc-section doc-light page-break-before">
+          <div class="section-head">
+            <div class="kicker-row">
+              <span class="index-mark">02</span>
+              <span class="hairline-short" aria-hidden="true"></span>
+              <span class="kicker-text">PAID + EMAIL/SMS COMPOUNDING MODEL · ILLUSTRATIVE SCENARIO ESTIMATE</span>
+            </div>
+            <h2 class="section-title" id="outModelTitle">
+              Capturing post-click margin over 90 days and 12 months.
+            </h2>
+            <p class="section-intro" id="outModelIntro"></p>
+          </div>
+
+          <!-- 4 Editorial KPI Metrics -->
+          <div class="kpi-ledger" aria-label="Projected Financial Outcomes">
+            <div class="kpi-cell">
+              <span class="kpi-label">90-DAY MODELED REVENUE</span>
+              <span class="kpi-value tabular" id="kpi90Day">$0</span>
+              <span class="kpi-sub">Cumulative Months 1–3</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-label">12-MONTH MODELED REVENUE</span>
+              <span class="kpi-value tabular" id="kpi12Month">$0</span>
+              <span class="kpi-sub">Compounded Annual Total</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-label">INCREMENTAL RETENTION LIFT</span>
+              <span class="kpi-value kpi-accent tabular" id="kpiLift">+$0</span>
+              <span class="kpi-sub" id="kpiLiftPct">vs. Paid-Only Baseline</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-label">MONTH 12 BLENDED ROAS</span>
+              <span class="kpi-value tabular" id="kpiRoas">0.0&times;</span>
+              <span class="kpi-sub" id="kpiRoasBase">vs. 0.0&times; Paid-Only</span>
+            </div>
+          </div>
+
+          <!-- Inline SVG Compounding Chart -->
+          <div class="chart-frame">
+            <div class="chart-header">
+              <div class="chart-title-block">
+                <span class="chart-heading">12-Month Cumulative Revenue Trajectory</span>
+                <span class="chart-caption">Illustrative Scenario Estimate — Paid Acquisition Only vs. Paid + Post-Click Email/SMS Flows</span>
+              </div>
+              <div class="chart-legend" aria-label="Chart Legend">
+                <span class="legend-item"><span class="legend-line legend-compound"></span>Paid + Email/SMS Compounding</span>
+                <span class="legend-item"><span class="legend-line legend-baseline"></span>Paid Media Only (Baseline)</span>
+              </div>
+            </div>
+            <div class="chart-svg-wrap" id="chartContainer" role="img" aria-label="12-month compounding revenue chart"></div>
+          </div>
+
+          <!-- Milestone Breakdown Table -->
+          <div class="table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th scope="col">Milestone</th>
+                  <th scope="col" class="num">Monthly Ad Spend</th>
+                  <th scope="col" class="num">Paid-Only Revenue</th>
+                  <th scope="col" class="num">Email / SMS Lift</th>
+                  <th scope="col" class="num">Total Monthly Revenue</th>
+                  <th scope="col" class="num">Blended ROAS</th>
+                </tr>
+              </thead>
+              <tbody id="projectionTableBody"></tbody>
+            </table>
+          </div>
+
+          <p class="model-footnote">
+            <strong>Illustrative Scenario Estimate:</strong> Projections model steady monthly media deployment paired with progressive list capture, behavioral welcome/abandonment automation, and vertical-calibrated repeat or conversion velocity. Actual outcomes depend on offer-market fit, inventory/capacity, creative testing cadence, and attribution windows.
+          </p>
+        </section>
+
+        <!-- 03 / 30-60-90 DAY EXECUTION ROADMAP -->
+        <section class="doc-section doc-alabaster-warm page-break-before">
+          <div class="section-head">
+            <div class="kicker-row">
+              <span class="index-mark">03</span>
+              <span class="hairline-short" aria-hidden="true"></span>
+              <span class="kicker-text">30 / 60 / 90-DAY EXECUTION ROADMAP</span>
+            </div>
+            <h2 class="section-title" id="outRoadmapTitle">
+              A decisive 90-day build from foundation to compounding scale.
+            </h2>
+            <p class="section-intro">
+              Every sprint connects paid acquisition directly to post-click retention and conversion architecture—executed cleanly by Gil Marketing with zero guesswork.
+            </p>
+          </div>
+
+          <div class="roadmap-grid" id="roadmapGrid"></div>
+        </section>
+
+        <!-- 04 / LIVE 3D INTERACTIVE WORLDS PROOF -->
+        <section class="doc-section doc-dark page-break-before">
+          <div class="section-head">
+            <div class="kicker-row">
+              <span class="index-mark">04</span>
+              <span class="hairline-short" aria-hidden="true"></span>
+              <span class="kicker-text">SELECTED PROOF · LIVE INTERACTIVE 3D BRAND WORLDS</span>
+            </div>
+            <h2 class="section-title">
+              Destinations built to command attention and pricing power.
+            </h2>
+            <p class="section-intro">
+              Beyond media buying and lifecycle flows, Gil Marketing builds photoreal, navigable 3D spaces that turn passive traffic into immersive brand experiences. Inspect three live environments below.
+            </p>
+          </div>
+
+          <div class="worlds-ledger">
+            <a href="https://grandpajackai.github.io/benny-the-butcher-demo/world/" target="_blank" rel="noopener noreferrer" class="world-row">
+              <div class="world-index">I</div>
+              <div class="world-main">
+                <h3 class="world-name">Benny the Butcher &mdash; <em>Montana Ave.</em></h3>
+                <p class="world-desc">Photoreal Buffalo flagship featuring navigable BSF Boutique WebGL rack, interactive vinyl crate lift, and living-video Social Club.</p>
+                <span class="world-url-print">grandpajackai.github.io/benny-the-butcher-demo/world/</span>
+              </div>
+              <div class="world-action">Enter World <span aria-hidden="true">&rarr;</span></div>
+            </a>
+
+            <a href="https://grandpajackai.github.io/kevin-gates-demo/" target="_blank" rel="noopener noreferrer" class="world-row">
+              <div class="world-index">II</div>
+              <div class="world-main">
+                <h3 class="world-name">Kevin Gates &mdash; <em>The House on the Stomach</em></h3>
+                <p class="world-desc">Baton Rouge architectural sanctuary with multi-station living video in The Ritual, BWA Supply boutique, and Brasi Tapes listening vault.</p>
+                <span class="world-url-print">grandpajackai.github.io/kevin-gates-demo/</span>
+              </div>
+              <div class="world-action">Enter World <span aria-hidden="true">&rarr;</span></div>
+            </a>
+
+            <a href="https://grandpajackai.github.io/mike-will-demo/" target="_blank" rel="noopener noreferrer" class="world-row">
+              <div class="world-index">III</div>
+              <div class="world-main">
+                <h3 class="world-name">Mike WiLL Made-It &mdash; <em>@ 874</em></h3>
+                <p class="world-desc">EarDrummers compound anchored by active SSL 4000 G+ Control Room A, The Vault discography archive, and Pro Shop merch rack.</p>
+                <span class="world-url-print">grandpajackai.github.io/mike-will-demo/</span>
+              </div>
+              <div class="world-action">Enter World <span aria-hidden="true">&rarr;</span></div>
+            </a>
+          </div>
+        </section>
+
+        <!-- 05 / INVESTMENT & NEXT-STEP SIGNATURE BLOCK -->
+        <section class="doc-section doc-light page-break-before">
+          <div class="section-head">
+            <div class="kicker-row">
+              <span class="index-mark">05</span>
+              <span class="hairline-short" aria-hidden="true"></span>
+              <span class="kicker-text">INVESTMENT &amp; AUTHORIZATION</span>
+            </div>
+            <h2 class="section-title">Recommended engagement &amp; immediate next steps.</h2>
+          </div>
+
+          <div class="investment-panel">
+            <div class="investment-head">
+              <div>
+                <span class="investment-eyebrow">RECOMMENDED TIER</span>
+                <h3 class="investment-name" id="outTierName">Flagship 3D Interactive World + Retainer</h3>
+                <p class="investment-summary" id="outTierSummary"></p>
+              </div>
+              <div class="investment-price-block">
+                <span class="investment-price tabular" id="outTierPrice">$10,000 setup + $4,500/mo</span>
+                <span class="investment-terms" id="outTierTerms">One-time 3D world build + 90-day initial growth term</span>
+              </div>
+            </div>
+
+            <div class="investment-scope">
+              <div class="scope-col">
+                <span class="scope-heading">INCLUDED DELIVERABLES</span>
+                <ul class="scope-list" id="outTierDeliverables"></ul>
+              </div>
+              <div class="scope-col">
+                <span class="scope-heading">ONBOARDING CADENCE</span>
+                <ol class="onboarding-list">
+                  <li><strong>Day 1 &mdash; Alignment &amp; Access:</strong> Ad account, analytics, CRM/ESP, and brand asset handoff within 24 hours of authorization.</li>
+                  <li><strong>Days 2–10 &mdash; Architecture Sprint:</strong> Tracking verification, lifecycle flow build, creative matrix, and destination staging.</li>
+                  <li><strong>Day 14 &mdash; Live Deployment:</strong> Paid acquisition &amp; post-click compounding flows live with weekly executive reporting.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive CTA (Screen Only) -->
+          <div class="approval-cta-bar">
+            <div class="approval-cta-copy">
+              <span class="approval-cta-title">Ready to move forward for <span id="outCompanyCta">The Meridian Residences</span>?</span>
+              <span class="approval-cta-sub">Direct principal-to-principal kickoff with Brandon Gil &middot; <a href="mailto:brandon@gil.marketing">brandon@gil.marketing</a> &middot; <a href="https://gil.marketing" target="_blank" rel="noopener noreferrer">gil.marketing</a></span>
+            </div>
+            <a href="mailto:brandon@gil.marketing" class="btn-approve" id="btnApproveMail">Approve &amp; Schedule Kickoff &rarr;</a>
+          </div>
+
+          <!-- Formal Signature Block (Screen & Print) -->
+          <div class="signature-grid">
+            <div class="sig-col">
+              <span class="sig-label">SUBMITTED BY</span>
+              <div class="sig-line sig-signed">Brandon Gil</div>
+              <div class="sig-meta">
+                <strong>Brandon Gil</strong> &mdash; Managing Principal, Gil Marketing<br />
+                brandon@gil.marketing &middot; gil.marketing
+              </div>
+            </div>
+            <div class="sig-col">
+              <span class="sig-label">ACCEPTED FOR <span id="outCompanySig">THE MERIDIAN RESIDENCES</span></span>
+              <div class="sig-line"></div>
+              <div class="sig-meta">
+                <strong id="outContactSig">Cameron Paktinat</strong> &mdash; Authorized Signatory<br />
+                Date: ___________________________
+              </div>
+            </div>
+          </div>
+
+          <footer class="doc-footer">
+            <span>GIL MARKETING &middot; PAID ACQUISITION, LIFECYCLE COMPOUNDING &amp; INTERACTIVE 3D WORLDS</span>
+            <span>CONFIDENTIAL &middot; PREPARED FOR <span id="outCompanyFooter">THE MERIDIAN RESIDENCES</span></span>
+          </footer>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
